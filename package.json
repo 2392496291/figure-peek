@@ -1,0 +1,47 @@
+{
+  "name": "figure-peek",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "图旁 FigurePeek — 点击 PDF 正文里的「图 3 / Figure 3」，在侧边查看对应图片的独立阅读模块",
+  "scripts": {
+    "predev": "node scripts/copy-pdfjs-assets.mjs",
+    "dev": "vite --host 127.0.0.1 --port 5178",
+    "prebuild": "node scripts/copy-pdfjs-assets.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5178",
+    "test": "vitest run",
+    "e2e": "node scripts/e2e.cjs",
+    "screenshots": "node scripts/capture-screenshots.cjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "5.7.284",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "playwright": "^1.65.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2392496291/figure-peek.git"
+  },
+  "homepage": "https://figure-peek.vercel.app",
+  "author": "figure-peek contributors",
+  "keywords": [
+    "pdf",
+    "figure",
+    "table",
+    "reader",
+    "pdfjs",
+    "study",
+    "macos"
+  ]
+}
